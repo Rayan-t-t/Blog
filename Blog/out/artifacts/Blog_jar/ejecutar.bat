@@ -1,0 +1,1 @@
+java -jar Blog.jar
