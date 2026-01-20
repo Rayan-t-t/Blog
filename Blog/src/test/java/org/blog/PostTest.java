@@ -7,16 +7,16 @@ public class PostTest {
 
     @Test
     void testCrearPost() {
-       /* Usuario u = new Usuario("Laura");
+        Usuario u = new Usuario("Laura");
         Post p = new Post("Mi post", u, "Contenido");
 
         assertNotNull(p);
-        */
+
     }
 
     @Test
     void testMostrar() {
-        /*
+
         Usuario u = new Usuario("Mario");
         Post p = new Post("Hola", u, "Texto de prueba");
 
@@ -31,6 +31,6 @@ public class PostTest {
         assertTrue(resultado.contains("Creador: Mario"));
         assertTrue(resultado.contains("Texto de prueba"));
 
-         */
+
     }
 }
